@@ -47,7 +47,6 @@ flowchart LR
     E[Estadística<br>Python] <--> O
 ```
 
-> La integración del módulo estadístico está por definirse.
 
 ## Carrera beneficiada
 
@@ -103,4 +102,4 @@ SportStats-TEC/
 
 ## Privacidad
 
-Este repositorio no incluye credenciales, claves ni datos reales de estudiantes. Los datos de prueba son ficticios.
+Este repositorio no incluye credenciales, claves ni datos reales de estudiantes.
